@@ -26,7 +26,7 @@ const config = {
 };
 
 const requiredFields = ['title', 'type', 'status', 'author', 'updated', 'tags', 'topics', 'visions', 'variables'];
-const allowedStatuses = ['draft', 'source-seeded', 'evidence-seeded', 'evidence-note', 'placeholder', 'open-for-review', 'reviewed', 'published', 'needs-update'];
+const allowedStatuses = ['draft', 'source-seeded', 'evidence-seeded', 'data-enriched', 'evidence-note', 'placeholder', 'open-for-review', 'reviewed', 'published', 'needs-update'];
 const variableIdPattern = /^[a-z][a-z0-9_]*$/;
 
 function parseFrontmatter(source, file) {

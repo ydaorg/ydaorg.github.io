@@ -6,7 +6,7 @@ author: YDA research seed
 updated: 2026-06-08
 tags: youth policy progress, rating card, accountability, Youth2030, OECD, ILO
 source: https://www.un.org/youthaffairs/en/youth2030/scorecards
-topics: Policy audit, Youth development rights, Housing and life security, Labor and career, Health and care, Participation
+topics: Policy audit, Youth development rights, Housing and security, Labor and career, Health and care, Participation
 visions: Accountability, Youth rights, Life foundations, Good work, Participation
 variables: implementation_accountability, data_quality, budget_targeting, benefit_take_up, policy_trust, public_agency, housing_cost_burden, income_security, counseling_access
 related: 006-policy-youth-basic-act,009-indicator-youth-labor-transition
