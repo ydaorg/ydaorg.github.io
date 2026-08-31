@@ -1,0 +1,36 @@
+{
+  "current": "2025-cash-flow",
+  "items": [
+    {
+      "id": "2025-cash-flow",
+      "year": "2025",
+      "title": "2025 年度現金收支表",
+      "type": "現金收支表",
+      "status": "已上架",
+      "date": "2026-05-29",
+      "href": "disclosure/2025_final.pdf",
+      "preview": "disclosure/previews/2025_final.pdf.png",
+      "summary": "2025 年度現金收支表已公開上架，可於本頁預覽或開啟完整 PDF。"
+    },
+    {
+      "id": "2024-cash-flow",
+      "year": "2024",
+      "title": "2024 年度現金收支表",
+      "type": "現金收支表",
+      "status": "待上架",
+      "date": "",
+      "href": "",
+      "summary": "待正式 PDF 確認後上架。"
+    },
+    {
+      "id": "2023-cash-flow",
+      "year": "2023",
+      "title": "2023 年度現金收支表",
+      "type": "現金收支表",
+      "status": "待上架",
+      "date": "",
+      "href": "",
+      "summary": "待正式 PDF 確認後上架。"
+    }
+  ]
+}

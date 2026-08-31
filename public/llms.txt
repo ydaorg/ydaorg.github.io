@@ -1,0 +1,50 @@
+# Youth Development Association
+
+This site is a bilingual, Markdown-first public knowledge base for youth rights, youth development policy, annual conference archives and an open youth policy co-creation wall in Taiwan.
+
+Important routes:
+
+- /#/zh/home: Traditional Chinese homepage
+- /#/zh/about: association profile and history
+- /#/zh/viewpoints: viewpoints and records
+- /#/zh/podcast: podcast embeds and episode notes
+- /#/zh/annual: annual conference archive
+- /#/zh/annual/2026: 2026 Survival Archive conference microsite
+- /#/zh/whitepaper: open youth policy whitepaper
+- /#/zh/contact: contact information
+
+Core content source:
+
+- src/content/zh/*.md
+- src/content/en/*.md
+- src/content/zh/whitepaper/*.md
+- src/content/en/whitepaper/*.md
+
+Whitepaper writing card types:
+
+- problem cards
+- vision cards
+- case cards
+- policy cards
+- budget cards
+- evidence cards
+- indicator cards
+- proposal cards
+- disagreement cards
+- conference echo cards
+
+Collaboration model:
+
+- Human contributors write Markdown with frontmatter.
+- New formal writings enter through pull requests.
+- Issues are used for missing data, source requests, broken links and correction tasks.
+- Discussions or Giscus are used for open debate, conference comments and live interaction.
+- AI assistants may summarize, compare, detect related drafts, suggest citations and prepare pull requests.
+- Human editors review all final changes.
+- Discussions can be connected through GitHub Discussions, Giscus or issue-based review.
+
+Auto-growth model:
+
+- Topic groups, card type counts and backlinks are generated from Markdown metadata.
+- Vision and system-variable maps should be generated from reviewed metadata.
+- AI may propose causal links, polarity and delay labels, but human editors should review them before merge.

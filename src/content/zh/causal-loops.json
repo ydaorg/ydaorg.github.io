@@ -1,0 +1,657 @@
+[
+  {
+    "id": "R1",
+    "name": "回應透明的信任增強環",
+    "type": "增強環",
+    "topics": [
+      "青年發展權",
+      "公共參與",
+      "政策管考"
+    ],
+    "topicVariables": {
+      "青年發展權": [
+        "policy_trust",
+        "response_transparency"
+      ],
+      "公共參與": [
+        "public_agency",
+        "response_transparency"
+      ],
+      "政策管考": [
+        "response_transparency"
+      ]
+    },
+    "text": "政策回應越透明，制度信任越高；制度信任提高後，青年更願意參與；持續參與又會提高政府公開回應的壓力。",
+    "variables": [
+      "response_transparency",
+      "policy_trust",
+      "public_agency"
+    ],
+    "edges": [
+      [
+        "response_transparency",
+        "+",
+        "policy_trust",
+        "回應透明提高制度信任",
+        "medium"
+      ],
+      [
+        "policy_trust",
+        "+",
+        "public_agency",
+        "信任提高參與效能感",
+        "medium"
+      ],
+      [
+        "public_agency",
+        "+",
+        "response_transparency",
+        "持續參與推動公開回應",
+        "medium"
+      ]
+    ],
+    "evidence": "參與制度推論，需以青諮採納率、回應時間與參與者追蹤調查補強。"
+  },
+  {
+    "id": "B1",
+    "name": "租屋支持的壓力平衡環",
+    "type": "平衡環",
+    "topics": [
+      "居住與生活安全",
+      "健康與照顧",
+      "政策管考"
+    ],
+    "topicVariables": {
+      "居住與生活安全": [
+        "market_transparency",
+        "housing_cost_burden"
+      ],
+      "健康與照顧": [
+        "mental_health_need"
+      ],
+      "政策管考": [
+        "data_quality",
+        "budget_targeting"
+      ]
+    },
+    "text": "資料品質提升後，預算更可能對準租屋青年；補貼與租屋支持若能抵達需求者，可降低租屋成本負擔，進而減少心理健康需求。",
+    "variables": [
+      "market_transparency",
+      "data_quality",
+      "budget_targeting",
+      "housing_cost_burden",
+      "mental_health_need"
+    ],
+    "edges": [
+      [
+        "market_transparency",
+        "+",
+        "data_quality",
+        "實價登錄與租賃資料可比較後，資料品質提高",
+        "short"
+      ],
+      [
+        "data_quality",
+        "+",
+        "budget_targeting",
+        "資料越完整，預算越能對準需求者",
+        "short"
+      ],
+      [
+        "budget_targeting",
+        "-",
+        "housing_cost_burden",
+        "租屋支持抵達後降低負擔",
+        "short"
+      ],
+      [
+        "housing_cost_burden",
+        "+",
+        "mental_health_need",
+        "負擔越高，心理健康需求越高",
+        "medium"
+      ],
+      [
+        "mental_health_need",
+        "+",
+        "market_transparency",
+        "需求被記錄後回到資料缺口，推動市場資料補強",
+        "long"
+      ]
+    ],
+    "evidence": "Twinkle Hub 可協助定位 data.gov.tw 實價登錄資料；內政部租金補貼資料可追蹤補貼抵達與負擔下降，心理健康效果需補本土縱貫資料。"
+  },
+  {
+    "id": "B2",
+    "name": "心理支持量能的服務平衡環",
+    "type": "平衡環",
+    "topics": [
+      "健康與照顧",
+      "政策管考"
+    ],
+    "topicVariables": {
+      "健康與照顧": [
+        "mental_health_need",
+        "help_seeking_visibility",
+        "service_capacity",
+        "counseling_access"
+      ],
+      "政策管考": [
+        "data_quality",
+        "budget_targeting"
+      ]
+    },
+    "text": "心理健康需求提高，若更多青年進入求助流程，服務資料會讓缺口更可見；預算與量能跟上後，心理支持可近性提高，未被承接的需求才有機會下降。",
+    "variables": [
+      "mental_health_need",
+      "help_seeking_visibility",
+      "data_quality",
+      "budget_targeting",
+      "service_capacity",
+      "counseling_access"
+    ],
+    "edges": [
+      [
+        "mental_health_need",
+        "+",
+        "help_seeking_visibility",
+        "需求提高且宣導有效時，更多青年進入求助流程",
+        "short"
+      ],
+      [
+        "help_seeking_visibility",
+        "+",
+        "data_quality",
+        "求助紀錄改善需求與缺口辨識",
+        "medium"
+      ],
+      [
+        "data_quality",
+        "+",
+        "budget_targeting",
+        "資料越完整，預算越能對準地區與族群缺口",
+        "short"
+      ],
+      [
+        "budget_targeting",
+        "+",
+        "service_capacity",
+        "預算對準後擴大合作機構與可預約時段",
+        "medium"
+      ],
+      [
+        "service_capacity",
+        "+",
+        "counseling_access",
+        "服務量能提高，心理支持更容易取得",
+        "short"
+      ],
+      [
+        "counseling_access",
+        "-",
+        "mental_health_need",
+        "早期支持與轉介可降低未被承接的需求",
+        "short"
+      ]
+    ],
+    "evidence": "衛福部青壯世代心理健康支持方案已有使用人次、合作機構與預算資料；仍需補上等待時間、地區覆蓋與後續追蹤。"
+  },
+  {
+    "id": "R2",
+    "name": "職涯能力與收入安全增強環",
+    "type": "增強環",
+    "topics": [
+      "勞動與職涯"
+    ],
+    "topicVariables": {
+      "勞動與職涯": [
+        "training_access",
+        "career_mobility",
+        "income_security"
+      ]
+    },
+    "text": "訓練可近性提高，職涯轉換能力提升；轉換能力改善後，可能提高收入安全，進一步讓青年更能承擔進修與轉職風險。",
+    "variables": [
+      "training_access",
+      "career_mobility",
+      "income_security"
+    ],
+    "edges": [
+      [
+        "training_access",
+        "+",
+        "career_mobility",
+        "訓練可近提高轉換選項",
+        "medium"
+      ],
+      [
+        "career_mobility",
+        "+",
+        "income_security",
+        "轉換能力改善中長期收入",
+        "long"
+      ],
+      [
+        "income_security",
+        "+",
+        "training_access",
+        "收入安全提高參訓承擔能力",
+        "medium"
+      ]
+    ],
+    "evidence": "勞動部青年勞工調查可支持問題方向，仍需長期追蹤訓練後收入與轉職成果。"
+  },
+  {
+    "id": "R3",
+    "name": "不穩定疊加的耗損增強環",
+    "type": "增強環",
+    "topics": [
+      "居住與生活安全",
+      "勞動與職涯",
+      "健康與照顧",
+      "公共參與",
+      "政策管考"
+    ],
+    "topicVariables": {
+      "居住與生活安全": [
+        "housing_cost_burden"
+      ],
+      "勞動與職涯": [
+        "income_security",
+        "career_mobility"
+      ],
+      "健康與照顧": [
+        "mental_health_need"
+      ],
+      "公共參與": [
+        "public_agency"
+      ],
+      "政策管考": [
+        "data_quality",
+        "budget_targeting"
+      ]
+    },
+    "text": "租屋負擔提高會削弱收入安全感與職涯轉換空間，心理健康需求升高後又降低公共參與能量；參與能量下降，政策回應與資料品質更難被持續追蹤，最後使支持資源更難對準真正需求。",
+    "variables": [
+      "housing_cost_burden",
+      "income_security",
+      "career_mobility",
+      "mental_health_need",
+      "public_agency",
+      "data_quality",
+      "budget_targeting"
+    ],
+    "edges": [
+      [
+        "housing_cost_burden",
+        "-",
+        "income_security",
+        "租屋負擔提高，會壓縮可自由安排的現金流與安全感",
+        "medium"
+      ],
+      [
+        "income_security",
+        "+",
+        "career_mobility",
+        "收入安全感越高，越能承擔轉職、進修或跨區就業",
+        "medium"
+      ],
+      [
+        "career_mobility",
+        "-",
+        "mental_health_need",
+        "職涯選項越少，壓力越容易累積成未被承接的需求",
+        "long"
+      ],
+      [
+        "mental_health_need",
+        "-",
+        "public_agency",
+        "心理負荷過高會降低持續參與公共討論的能量",
+        "short"
+      ],
+      [
+        "public_agency",
+        "+",
+        "data_quality",
+        "持續參與與回報能讓政策缺口更可見",
+        "long"
+      ],
+      [
+        "data_quality",
+        "+",
+        "budget_targeting",
+        "資料越完整，預算越能對準青年樣態與風險組合",
+        "short"
+      ],
+      [
+        "budget_targeting",
+        "-",
+        "housing_cost_burden",
+        "支持若抵達需求者，可降低實際租屋負擔",
+        "short"
+      ]
+    ],
+    "evidence": "這是一條跨議題整合假設：勞動、租屋、心理健康與參與各段已有初始資料，整條回饋仍需用臺灣本土追蹤資料串接。"
+  },
+  {
+    "id": "B3",
+    "name": "可負擔居住與通勤時間的平衡環",
+    "type": "平衡環",
+    "topics": [
+      "居住與生活安全",
+      "勞動與職涯",
+      "健康與照顧",
+      "政策管考"
+    ],
+    "topicVariables": {
+      "居住與生活安全": [
+        "housing_cost_burden",
+        "commute_burden",
+        "benefit_take_up"
+      ],
+      "勞動與職涯": [
+        "commute_burden"
+      ],
+      "健康與照顧": [
+        "mental_health_need"
+      ],
+      "政策管考": [
+        "data_quality",
+        "budget_targeting"
+      ]
+    },
+    "text": "當可負擔租屋圈縮小，青年可能以更長通勤換取較低租金；通勤時間提高會壓縮訓練與求職準備，也增加心理壓力。若租賃、交通與就業資料能被串接，預算才可能同時回應租屋補貼、交通支持與職涯服務。",
+    "variables": [
+      "budget_targeting",
+      "housing_cost_burden",
+      "commute_burden",
+      "mental_health_need",
+      "benefit_take_up",
+      "data_quality"
+    ],
+    "edges": [
+      [
+        "budget_targeting",
+        "-",
+        "housing_cost_burden",
+        "租屋、交通或就業支持抵達需求者後，居住成本壓力下降",
+        "short"
+      ],
+      [
+        "housing_cost_burden",
+        "+",
+        "commute_burden",
+        "可負擔租屋選擇不足時，青年可能以更長通勤換取較低租金",
+        "medium"
+      ],
+      [
+        "commute_burden",
+        "+",
+        "mental_health_need",
+        "長通勤累積時間壓力與疲勞，可能提高心理健康需求",
+        "medium"
+      ],
+      [
+        "mental_health_need",
+        "+",
+        "benefit_take_up",
+        "需求被宣導與辨識後，更多青年進入補貼、諮商或支持服務流程",
+        "short"
+      ],
+      [
+        "benefit_take_up",
+        "+",
+        "data_quality",
+        "使用資料回流後，能看見地區、資格與服務缺口",
+        "medium"
+      ],
+      [
+        "data_quality",
+        "+",
+        "budget_targeting",
+        "租賃、交通與就業資料可比較時，政策更可能對準通勤與居住雙重壓力",
+        "short"
+      ]
+    ],
+    "evidence": "Twinkle Hub 可串接租賃實價登錄、交通運輸與勞動資料；通勤到心理健康的段落需補臺灣青年樣本。"
+  },
+  {
+    "id": "R4",
+    "name": "資料品質與支持使用率增強環",
+    "type": "增強環",
+    "topics": [
+      "居住與生活安全",
+      "勞動與職涯",
+      "健康與照顧",
+      "政策管考"
+    ],
+    "topicVariables": {
+      "居住與生活安全": [
+        "benefit_take_up",
+        "housing_cost_burden"
+      ],
+      "勞動與職涯": [
+        "benefit_take_up",
+        "income_security"
+      ],
+      "健康與照顧": [
+        "benefit_take_up",
+        "counseling_access"
+      ],
+      "政策管考": [
+        "data_quality",
+        "budget_targeting",
+        "implementation_accountability"
+      ]
+    },
+    "text": "資料品質越好，越能看出誰符合資格卻沒有使用支持；政策降低資訊與申請門檻後，使用資料又會回流成更完整的需求地圖。這個環路適合用來追蹤租金補貼、尋職津貼、就業獎勵與心理諮商。",
+    "variables": [
+      "data_quality",
+      "budget_targeting",
+      "benefit_take_up",
+      "income_security",
+      "policy_trust"
+    ],
+    "edges": [
+      [
+        "data_quality",
+        "+",
+        "budget_targeting",
+        "資料越完整，預算越能對準青年樣態與地區缺口",
+        "short"
+      ],
+      [
+        "budget_targeting",
+        "+",
+        "benefit_take_up",
+        "政策設計若降低資格辨識與申請成本，支持使用率提高",
+        "medium"
+      ],
+      [
+        "benefit_take_up",
+        "+",
+        "income_security",
+        "就業與尋職支持被使用，可降低求職期現金流風險",
+        "short"
+      ],
+      [
+        "income_security",
+        "+",
+        "policy_trust",
+        "支持確實抵達後，青年對制度承諾的信任提高",
+        "medium"
+      ],
+      [
+        "policy_trust",
+        "+",
+        "data_quality",
+        "信任提高後，青年較願意回報經驗、填寫調查與揭露政策落差",
+        "long"
+      ]
+    ],
+    "evidence": "Twinkle Hub 已可找到租賃、青年就業方案與心理健康服務資料；使用率到制度信任需補本土追蹤。"
+  },
+  {
+    "id": "R5",
+    "name": "公共賦權與執行當責增強環",
+    "type": "增強環",
+    "topics": [
+      "公共參與",
+      "政策管考",
+      "青年發展權"
+    ],
+    "topicVariables": {
+      "公共參與": [
+        "public_agency",
+        "response_transparency"
+      ],
+      "政策管考": [
+        "administrative_capacity",
+        "implementation_accountability",
+        "data_quality"
+      ],
+      "青年發展權": [
+        "policy_trust",
+        "implementation_accountability"
+      ]
+    },
+    "text": "公共參與若只停在表達意見，效能感不會累積；當行政端能把意見接到資料、預算、採購與回應，參與者才會看見政策影響，進一步提高追蹤與當責能量。",
+    "variables": [
+      "public_agency",
+      "response_transparency",
+      "implementation_accountability",
+      "administrative_capacity",
+      "policy_trust"
+    ],
+    "edges": [
+      [
+        "public_agency",
+        "+",
+        "response_transparency",
+        "持續參與與追蹤提高公開回應壓力",
+        "medium"
+      ],
+      [
+        "response_transparency",
+        "+",
+        "implementation_accountability",
+        "採納與未採納理由公開後，承諾更容易被追蹤到執行",
+        "medium"
+      ],
+      [
+        "implementation_accountability",
+        "+",
+        "administrative_capacity",
+        "外部當責推動流程改善、資料欄位標準化與跨機關協作",
+        "long"
+      ],
+      [
+        "administrative_capacity",
+        "+",
+        "response_transparency",
+        "行政承接量能提高，較能回應意見與修正政策",
+        "short"
+      ],
+      [
+        "response_transparency",
+        "+",
+        "policy_trust",
+        "清楚回應與修正紀錄累積制度信任",
+        "medium"
+      ],
+      [
+        "policy_trust",
+        "+",
+        "public_agency",
+        "制度信任提高後，青年更願意再次參與",
+        "medium"
+      ]
+    ],
+    "evidence": "Youth2030 把參與倡議、投資解方與當責列為相互支撐的能力；臺灣參與式預算研究也支持「形式賦權到實質回應」的問題意識。青年政策仍需採納率、預算銜接與執行追蹤資料。"
+  },
+  {
+    "id": "R6",
+    "name": "進展報告與青年解方投資增強環",
+    "type": "增強環",
+    "topics": [
+      "政策管考",
+      "公共參與",
+      "青年發展權",
+      "年會與願景"
+    ],
+    "topicVariables": {
+      "政策管考": [
+        "data_quality",
+        "implementation_accountability",
+        "budget_targeting"
+      ],
+      "公共參與": [
+        "public_agency",
+        "response_transparency"
+      ],
+      "青年發展權": [
+        "policy_trust",
+        "benefit_take_up"
+      ],
+      "年會與願景": [
+        "data_quality",
+        "implementation_accountability"
+      ]
+    },
+    "text": "定期進展報告讓資料缺口、政策落差與青年解方更可見；資料品質提高後，資源配置更能對準需求，支持使用率與制度信任提高，青年也更願意回報經驗與參與下一輪願景共創。",
+    "variables": [
+      "data_quality",
+      "implementation_accountability",
+      "budget_targeting",
+      "benefit_take_up",
+      "policy_trust",
+      "public_agency"
+    ],
+    "edges": [
+      [
+        "data_quality",
+        "+",
+        "implementation_accountability",
+        "資料能被整理成進展報告或 評分卡，政策承諾更容易被追蹤",
+        "medium"
+      ],
+      [
+        "implementation_accountability",
+        "+",
+        "budget_targeting",
+        "當責提高後，預算較容易回到資料顯示的缺口",
+        "medium"
+      ],
+      [
+        "budget_targeting",
+        "+",
+        "benefit_take_up",
+        "資源對準後，符合需求者更可能使用支持",
+        "medium"
+      ],
+      [
+        "benefit_take_up",
+        "+",
+        "policy_trust",
+        "支持真的抵達後，制度信任提高",
+        "medium"
+      ],
+      [
+        "policy_trust",
+        "+",
+        "public_agency",
+        "信任提高後，青年更願意參與與回報經驗",
+        "medium"
+      ],
+      [
+        "public_agency",
+        "+",
+        "data_quality",
+        "青年參與與回報讓資料更完整，下一輪報告更準確",
+        "long"
+      ]
+    ],
+    "evidence": "參考 Youth2030 2025 進展報告的 評分卡、五大行動領域與四項基礎能力；臺灣資料可優先透過 Twinkle Hub 尋找，再由資料卡標註限制。"
+  }
+]

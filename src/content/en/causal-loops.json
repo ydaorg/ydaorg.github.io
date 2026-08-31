@@ -1,0 +1,169 @@
+[
+  {
+    "id": "R1",
+    "name": "Response transparency and trust reinforcing loop",
+    "type": "Reinforcing loop",
+    "topics": [
+      "Youth development rights",
+      "Participation",
+      "Policy audit"
+    ],
+    "topicVariables": {
+      "Youth development rights": [
+        "policy_trust",
+        "response_transparency"
+      ],
+      "Participation": [
+        "public_agency",
+        "response_transparency"
+      ],
+      "Policy audit": [
+        "response_transparency"
+      ]
+    },
+    "text": "When policy response becomes more transparent, institutional trust rises. Higher trust makes youth more willing to participate, and continued participation increases pressure for public response.",
+    "variables": [
+      "response_transparency",
+      "policy_trust",
+      "public_agency"
+    ],
+    "edges": [
+      [
+        "response_transparency",
+        "+",
+        "policy_trust",
+        "Transparent response increases trust",
+        "medium"
+      ],
+      [
+        "policy_trust",
+        "+",
+        "public_agency",
+        "Trust increases perceived agency",
+        "medium"
+      ],
+      [
+        "public_agency",
+        "+",
+        "response_transparency",
+        "Continued participation pushes public response",
+        "medium"
+      ]
+    ],
+    "evidence": "Institutional participation hypothesis; adoption rates, response time and participant follow-up data are needed."
+  },
+  {
+    "id": "B1",
+    "name": "Housing support pressure balancing loop",
+    "type": "Balancing loop",
+    "topics": [
+      "Housing and security",
+      "Health and care",
+      "Policy audit"
+    ],
+    "topicVariables": {
+      "Housing and security": [
+        "market_transparency",
+        "housing_cost_burden"
+      ],
+      "Health and care": [
+        "mental_health_need"
+      ],
+      "Policy audit": [
+        "data_quality",
+        "budget_targeting"
+      ]
+    },
+    "text": "Better data quality can help budgets target renting youth. If support reaches those in need, housing cost burden may fall and reduce mental health pressure.",
+    "variables": [
+      "market_transparency",
+      "data_quality",
+      "budget_targeting",
+      "housing_cost_burden",
+      "mental_health_need"
+    ],
+    "edges": [
+      [
+        "market_transparency",
+        "+",
+        "data_quality",
+        "Comparable rental data improves data quality",
+        "short"
+      ],
+      [
+        "data_quality",
+        "+",
+        "budget_targeting",
+        "Better data improves targeting",
+        "short"
+      ],
+      [
+        "budget_targeting",
+        "-",
+        "housing_cost_burden",
+        "Targeted support lowers burden",
+        "short"
+      ],
+      [
+        "housing_cost_burden",
+        "+",
+        "mental_health_need",
+        "Higher burden increases mental health need",
+        "medium"
+      ],
+      [
+        "mental_health_need",
+        "+",
+        "market_transparency",
+        "Recorded needs reveal market-data gaps",
+        "long"
+      ]
+    ],
+    "evidence": "Rent subsidy and rental market data can track reach and burden; local longitudinal mental health evidence is still needed."
+  },
+  {
+    "id": "R2",
+    "name": "Career capability and income security reinforcing loop",
+    "type": "Reinforcing loop",
+    "topics": [
+      "Labor and career"
+    ],
+    "topicVariables": {
+      "Labor and career": [
+        "training_access",
+        "career_mobility",
+        "income_security"
+      ]
+    },
+    "text": "Better training access improves career mobility. Improved mobility may increase income security, which further lets youth take training and transition risks.",
+    "variables": [
+      "training_access",
+      "career_mobility",
+      "income_security"
+    ],
+    "edges": [
+      [
+        "training_access",
+        "+",
+        "career_mobility",
+        "Accessible training expands transition options",
+        "medium"
+      ],
+      [
+        "career_mobility",
+        "+",
+        "income_security",
+        "Mobility can improve medium-term income",
+        "long"
+      ],
+      [
+        "income_security",
+        "+",
+        "training_access",
+        "Income security makes training easier to enter",
+        "medium"
+      ]
+    ],
+    "evidence": "Youth labor surveys support the problem direction; long-term income and training outcome tracking is needed."
+  }
+]

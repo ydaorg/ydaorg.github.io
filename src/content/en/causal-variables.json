@@ -1,0 +1,112 @@
+[
+  [
+    "housing_cost_burden",
+    "Housing cost burden",
+    "Rent, deposits, moving and commuting costs together create fixed-cost pressure."
+  ],
+  [
+    "rental_stability",
+    "Rental stability",
+    "Lease terms, moving risk, affordable supply and rental information transparency affect whether youth can stabilize life and work plans."
+  ],
+  [
+    "market_transparency",
+    "Rental market transparency",
+    "Whether transaction, rental and subsidy data can be queried, compared and labeled with limits."
+  ],
+  [
+    "income_security",
+    "Income security",
+    "Wages, working time, overtime, employment insurance and predictable cash flow."
+  ],
+  [
+    "career_mobility",
+    "Career mobility",
+    "Whether youth can afford the risk of changing jobs, studying, moving for work or choosing again."
+  ],
+  [
+    "training_access",
+    "Training access",
+    "Whether youth know available courses, have time to join them and can connect training to work."
+  ],
+  [
+    "mental_health_need",
+    "Mental health need",
+    "Needs formed by accumulated school, work, housing, care and isolation pressure."
+  ],
+  [
+    "help_seeking_visibility",
+    "Help-seeking visibility",
+    "Whether youth know resources, make appointments and have needs recorded by service systems."
+  ],
+  [
+    "service_capacity",
+    "Mental health service capacity",
+    "Partner institutions, professional staff, appointment slots, regional coverage and referral capacity."
+  ],
+  [
+    "counseling_access",
+    "Counseling access",
+    "Counseling slots, distance, cost, waiting time and referral quality."
+  ],
+  [
+    "public_agency",
+    "Public agency",
+    "Whether youth believe their input can be organized, answered and reflected in policy."
+  ],
+  [
+    "response_transparency",
+    "Response transparency",
+    "Whether government publishes adopted, partially adopted and rejected suggestions with reasons and timelines."
+  ],
+  [
+    "policy_trust",
+    "Policy trust",
+    "Trust built through commitments, open data, budget tracking and administrative response."
+  ],
+  [
+    "data_quality",
+    "Data quality",
+    "Completeness, comparability and bias labels across administrative data, surveys, anonymous experience and open data."
+  ],
+  [
+    "budget_targeting",
+    "Budget targeting",
+    "Whether resources reach youth who need them, not only those easiest to see or best at applying."
+  ],
+  [
+    "benefit_take_up",
+    "Support take-up",
+    "Whether eligible youth know, trust and complete applications or appointments."
+  ],
+  [
+    "commute_burden",
+    "Commute burden",
+    "Time cost created by housing location, work location, transit frequency and affordable rental areas."
+  ],
+  [
+    "family_support_buffer",
+    "Family support buffer",
+    "Whether family housing, financial support, care sharing and kin networks temporarily absorb transition risk."
+  ],
+  [
+    "administrative_capacity",
+    "Administrative capacity",
+    "Whether agencies can connect participation input, data analysis, budgeting and implementation into traceable workflows."
+  ],
+  [
+    "implementation_accountability",
+    "Implementation accountability",
+    "Whether commitments have responsible agencies, timelines, procurement or subsidy records, indicators and revision mechanisms."
+  ],
+  [
+    "service_wait_time",
+    "Service waiting time",
+    "Time between application, booking, review and actual support."
+  ],
+  [
+    "labor_market_fit",
+    "Training-labor market fit",
+    "Whether training content, vacancies, wage growth and job stability are aligned."
+  ]
+]

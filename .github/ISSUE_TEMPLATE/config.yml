@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 內容更新流程說明
+    url: https://github.com/your-org/yda-web/blob/main/CONTENT_WORKFLOW.md
+    about: 先閱讀協會觀點、共創牆卡片與公開徵信檔案的新增方式。

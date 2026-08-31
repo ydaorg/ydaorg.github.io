@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Vision formation report",
+    "updated": "2026.05.29",
+    "text": "Synthesizes youth visions from conferences, essays, proposals and co-created drafts, aligning them with Youth2030 priorities including participation, health foundations, decent work, rights and resilience.",
+    "indicators": [
+      "Vision cards",
+      "Linked themes",
+      "New or revised policy cards",
+      "New or revised dataset cards",
+      "Coverage of underserved youth groups"
+    ],
+    "next": "What life conditions are young people naming most often, and which visions still lack evidence?"
+  },
+  {
+    "title": "Strategy and measures report",
+    "updated": "2026.05.29",
+    "text": "Tracks whether each theme has mapped existing laws, policies, public datasets, research evidence and possible measures.",
+    "indicators": [
+      "Policy mapping completion",
+      "Comparable datasets",
+      "Measure gaps",
+      "Legal or administrative adjustment needs",
+      "Proposals with responsible agencies identified"
+    ],
+    "next": "Which visions already have policy tools, and which gaps need data, budget or legal changes?"
+  },
+  {
+    "title": "Youth policy progress report",
+    "updated": "2026.06.08",
+    "text": "The full report applies the Youth Policy Progress Rating Card to youth rights institutions, policy response and adoption, life-support services, and appropriate work and economic security. The initial conclusion is that no policy commitment can yet be marked as a milestone because outcome data for ages 18-35, sub-age breakdowns, at least two tracking periods and revision mechanisms remain insufficient.",
+    "linkSlug": "056-青年政策進展評分卡初評",
+    "linkLabel": "Read full progress report",
+    "indicators": [
+      "Outcome data availability for ages 18-35",
+      "Sub-age data availability for 18-24, 25-29 and 30-35",
+      "Policy adoption and response records",
+      "Life-support service reach and outcome changes",
+      "Appropriate work and economic security outcome data",
+      "Policy revision mechanisms after evidence review"
+    ],
+    "next": "Use the rating card framework to establish baseline scores for each policy commitment, prioritizing 18-35 data and 18-24, 25-29 and 30-35 sub-age groups before judging which commitments are near milestones and which remain preparing or moving."
+  }
+]

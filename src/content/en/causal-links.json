@@ -1,0 +1,82 @@
+[
+  [
+    "housing_cost_burden",
+    "+",
+    "mental_health_need",
+    "Higher rent increases stress.",
+    "short",
+    "Editorial hypothesis; local evidence needed."
+  ],
+  [
+    "housing_cost_burden",
+    "-",
+    "career_mobility",
+    "Higher fixed cost reduces career risk-taking.",
+    "medium",
+    "Editorial hypothesis; local evidence needed."
+  ],
+  [
+    "income_security",
+    "+",
+    "career_mobility",
+    "Stable income supports exploration.",
+    "medium",
+    "Youth labor survey direction; longitudinal evidence needed."
+  ],
+  [
+    "career_mobility",
+    "+",
+    "income_security",
+    "Mobility may improve long-term income.",
+    "long",
+    "Editorial hypothesis; longitudinal evidence needed."
+  ],
+  [
+    "mental_health_need",
+    "-",
+    "public_agency",
+    "High stress lowers participation capacity.",
+    "short",
+    "Editorial hypothesis; local evidence needed."
+  ],
+  [
+    "public_agency",
+    "+",
+    "policy_trust",
+    "Responsive participation builds trust.",
+    "medium",
+    "Participation-system hypothesis."
+  ],
+  [
+    "policy_trust",
+    "+",
+    "public_agency",
+    "Trust supports more participation.",
+    "medium",
+    "Participation-system hypothesis."
+  ],
+  [
+    "data_quality",
+    "+",
+    "budget_targeting",
+    "Better data improves targeting.",
+    "short",
+    "Policy-audit logic."
+  ],
+  [
+    "budget_targeting",
+    "-",
+    "mental_health_need",
+    "Targeted support lowers pressure.",
+    "medium",
+    "Editorial hypothesis; program evidence needed."
+  ],
+  [
+    "policy_trust",
+    "+",
+    "data_quality",
+    "Trust makes people more willing to share data.",
+    "long",
+    "Editorial hypothesis; local evidence needed."
+  ]
+]

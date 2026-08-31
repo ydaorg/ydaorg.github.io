@@ -1,0 +1,219 @@
+{
+  "taxonomy": [
+    [
+      "Youth development rights",
+      [
+        "youth basic act",
+        "institutions",
+        "generational justice"
+      ],
+      "Explores youth rights, institutional duties, cross-agency governance, budgets and long-term accountability."
+    ],
+    [
+      "Participation",
+      [
+        "participation",
+        "youth councils",
+        "feedback"
+      ],
+      "Maps youth councils, deliberation, civic collaboration and feedback mechanisms that can actually change policy."
+    ],
+    [
+      "Housing and security",
+      [
+        "housing",
+        "rental data",
+        "risk transfer"
+      ],
+      "Treats rent, moving risk, cost of living and opaque rental data as base conditions for youth development. The theme reads housing as a system of market transparency, rent burden, lease stability, commuting cost and family support rather than as a single housing program."
+    ],
+    [
+      "Labor and career",
+      [
+        "labor",
+        "employment",
+        "international"
+      ],
+      "Focuses on work, learning and career mobility beyond short-term employment numbers. The theme reads income security, training access, training-to-work connection, benefit take-up, rent pressure and age-segmented unemployment together."
+    ],
+    [
+      "Health and care",
+      [
+        "mental health",
+        "access"
+      ],
+      "Brings mental health, care duties, isolation and access barriers into youth policy by reading need, help-seeking visibility, service capacity, waiting time, referral and regional access together."
+    ],
+    [
+      "Policy audit",
+      [
+        "budget",
+        "indicators"
+      ],
+      "Uses budgets, indicators, data quality and delay effects to track whether policy commitments work."
+    ],
+    [
+      "Conference and vision",
+      [
+        "conference echo",
+        "vision",
+        "housing policy as substantive deprivation",
+        "labor conditions and psychosocial depletion"
+      ],
+      "Connects the 2026 conference themes, Housing Policy as Substantive Deprivation and Labor Conditions and Psychosocial Depletion, directly back into the youth policy co-creation wall. This is not an event log; it turns conference questions, visions and disputes into public arguments that can be reviewed, sourced and revised."
+    ]
+  ],
+  "baselines": {
+    "Youth development rights": {
+      "status": "Taiwan’s Youth Basic Act has introduced institutional language for young people aged 18 to 35, youth policy whitepapers, central and local youth affairs councils, public participation and youth impact assessment.",
+      "lawPolicy": [
+        "Youth Basic Act",
+        "Youth policy whitepaper",
+        "Central and local youth affairs councils",
+        "Youth impact assessment"
+      ],
+      "data": [
+        "Whitepaper revision records",
+        "Council agendas and decisions",
+        "Youth policy budgets and program lists",
+        "Legislative proposals"
+      ],
+      "measures": [
+        "Create cross-agency youth policy data fields",
+        "Publish reasons for adopted and rejected proposals",
+        "Connect youth impact assessment to budgets and performance review"
+      ]
+    },
+    "Participation": {
+      "status": "Youth advisory groups, conferences, proposal contests and deliberative activities provide entry points, but their value depends on whether input is answered, adopted, revised and implemented.",
+      "lawPolicy": [
+        "Youth Basic Act participation rules",
+        "Youth advisory groups",
+        "Public policy participation platform",
+        "Participatory budgeting and deliberation"
+      ],
+      "data": [
+        "Suggestion adoption rate",
+        "Response time",
+        "Budget or administrative follow-up after adoption",
+        "Participant follow-up surveys"
+      ],
+      "measures": [
+        "Build a traceable table from youth input to policy response",
+        "Publish reasons for non-adoption",
+        "Connect adopted proposals to budgets, procurement, subsidies or regulatory revision"
+      ]
+    },
+    "Housing and security": {
+      "status": "Youth housing risk comes from rent, lease stability, commute time, unequal family support and opaque market information. Rent-subsidy contract statistics can show part of the rental price landscape, and real-price registration can add market signals, but neither directly represents affordability for young people aged 18 to 35. Housing policy cannot be evaluated only by subsidy counts.",
+      "lawPolicy": [
+        "Housing Act",
+        "Rental Housing Market Development and Regulation Act",
+        "Central rent subsidy programs",
+        "Social housing and rental management programs"
+      ],
+      "data": [
+        "Rental price registration",
+        "Real estate transaction registration",
+        "Rent subsidy approval and beneficiary data",
+        "Social housing and rental management statistics",
+        "Transport data",
+        "Youth income and rent-burden ratio",
+        "Moving frequency and rental type"
+      ],
+      "measures": [
+        "Add cross-data on youth rent burden and commuting",
+        "Check whether support reaches young people without family buffers",
+        "Connect market transparency to subsidies and social housing location decisions",
+        "Include post-subsidy rent, deposits and moving costs in policy evaluation"
+      ]
+    },
+    "Labor and career": {
+      "status": "Youth employment policy underestimates insecurity when it only tracks employment rates. Youth labor survey data already shows that wages, first-job search difficulty, job-change reasons and training barriers are connected. This theme asks whether policy improves income security, training access and career mobility rather than only increasing matching or training counts.",
+      "lawPolicy": [
+        "Employment Service Act",
+        "Youth employment incentive programs",
+        "First-time job-seeker support",
+        "Youth job-search allowance",
+        "Youth employment flagship programs"
+      ],
+      "data": [
+        "Youth worker employment survey",
+        "Youth employment incentive statistics",
+        "Job-search allowance data",
+        "Training participation and employment outcome data",
+        "Age-segmented unemployment",
+        "One-to-three-year wages and stable employment after training"
+      ],
+      "measures": [
+        "Track outcomes one to three years after training",
+        "Connect job-search support to rent and commute costs",
+        "Audit why eligible youth do not apply or leave programs",
+        "Treat wages, career prospects and training information gaps as core outcome questions"
+      ]
+    },
+    "Health and care": {
+      "status": "Mental health support has expanded to young and middle-aged adults, and usage plus partner-institution counts show that the entry point is growing. Youth policy still needs more than service volume: it should read mental health need, help-seeking visibility, partner institutions, waiting time, completion, referrals and regional gaps together, while noting that the 15-45 program range is wider than the 18-35 youth definition.",
+      "lawPolicy": [
+        "Mental Health Act",
+        "Young and middle-aged mental health support program",
+        "Community mental health centers",
+        "Campus and workplace mental health resources"
+      ],
+      "data": [
+        "Program users",
+        "Partner institutions",
+        "Contracted medical institutions",
+        "Local counseling service data",
+        "Suicide and high-risk referral data",
+        "Booking wait time and failed booking reasons",
+        "18-35 user share and referral outcomes"
+      ],
+      "measures": [
+        "Publish waiting time and failed booking reasons",
+        "Include rent, work and care pressure in demand assessment",
+        "Track referrals and follow-up support",
+        "Turn partner institution geography and service capacity into access indicators"
+      ]
+    },
+    "Policy audit": {
+      "status": "Policy audit is not just publishing data. It should connect commitments to laws, budgets, procurement, subsidies, service use and outcome indicators.",
+      "lawPolicy": [
+        "Youth Basic Act whitepaper and councils",
+        "Budget and final account data",
+        "Government Procurement Act",
+        "Agency subsidy and commissioned project rules"
+      ],
+      "data": [
+        "Government budgets and final accounts",
+        "Government procurement data",
+        "Subsidy case data",
+        "Open data catalogs",
+        "Legislative proposals and votes"
+      ],
+      "measures": [
+        "Create a commitment-to-dataset crosswalk",
+        "Label update frequency and limits",
+        "Connect procurement and subsidy outcomes back to theme indicators"
+      ]
+    },
+    "Conference and vision": {
+      "status": "The 2026 conference centers on Housing Policy as Substantive Deprivation and Labor Conditions and Psychosocial Depletion. Housing is not a single housing program; it is a condition for staying connected to work, learning and support networks. Labor is not just employment rate; it combines wages, prospects, job-change costs, training access and psychosocial strain. Conference outputs return to vision, problem, policy and dataset drafts as the next revision entry point.",
+      "lawPolicy": [
+        "Housing policy as substantive deprivation: rent subsidies, social housing, rental-market transparency and youth income limits",
+        "Labor conditions and psychosocial depletion: age-segmented unemployment, pay and benefits, career prospects and training barriers",
+        "Conference echoes: converting online and in-person co-creation into reviewable drafts"
+      ],
+      "data": [
+        "Price-to-income ratios, mortgage burden and rental-subsidy active leases",
+        "Age-segmented unemployment, youth median wages, job-change reasons and training gaps",
+        "Conference proposals, field feedback, vision-card revision records and issue-variable versions"
+      ],
+      "measures": [
+        "Link housing and labor discussions back to housing stability, decent work, health and dignified life visions",
+        "Turn field experience into problem, dataset, policy, indicator or vision cards",
+        "Keep disputed or under-sourced claims as issues or discussions before the next PR"
+      ]
+    }
+  }
+}

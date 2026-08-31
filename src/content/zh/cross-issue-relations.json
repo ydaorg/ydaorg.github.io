@@ -1,0 +1,132 @@
+[
+  {
+    "fromTopic": "居住與生活安全",
+    "fromVariable": "market_transparency",
+    "polarity": "+",
+    "toTopic": "政策管考",
+    "toVariable": "data_quality",
+    "note": "不動產實價登錄與租賃資料若能被整理成可比較欄位，政策討論就能從個案感受進到地區、物件型態與時間序列。",
+    "delay": "short",
+    "evidence": "Twinkle Hub 可協助發現 data.gov.tw 資料集；政府資料開放平臺不動產實價登錄資訊標示買賣案件資料每 10 日更新一次。"
+  },
+  {
+    "fromTopic": "居住與生活安全",
+    "fromVariable": "housing_cost_burden",
+    "polarity": "-",
+    "toTopic": "勞動與職涯",
+    "toVariable": "income_security",
+    "note": "租屋成本負擔提高，會壓縮可自由安排的現金流，降低青年對收入與生活安排的安全感。",
+    "delay": "medium",
+    "evidence": "內政部租金補貼資料可觀察租金負擔；勞動部青年勞工調查可觀察薪資福利與轉職原因，交叉資料待補。"
+  },
+  {
+    "fromTopic": "勞動與職涯",
+    "fromVariable": "income_security",
+    "polarity": "+",
+    "toTopic": "居住與生活安全",
+    "toVariable": "rental_stability",
+    "note": "收入安全感提高，較能承擔押金、搬遷、通勤與租約變動，租屋穩定性也較可能提高。",
+    "delay": "medium",
+    "evidence": "方向可由薪資、就業穩定與租屋負擔資料交叉檢驗；目前列為待補臺灣量化資料。"
+  },
+  {
+    "fromTopic": "勞動與職涯",
+    "fromVariable": "career_mobility",
+    "polarity": "-",
+    "toTopic": "健康與照顧",
+    "toVariable": "mental_health_need",
+    "note": "職涯轉換能力越低，選項越少，壓力越容易累積成未被承接的心理健康需求。",
+    "delay": "long",
+    "evidence": "勞動部調查可支持職涯困境方向；心理健康效果需補本土追蹤資料。"
+  },
+  {
+    "fromTopic": "居住與生活安全",
+    "fromVariable": "housing_cost_burden",
+    "polarity": "+",
+    "toTopic": "健康與照顧",
+    "toVariable": "mental_health_need",
+    "note": "租屋成本負擔提高，會和工作、通勤、孤立與照顧壓力一起提高心理健康需求。",
+    "delay": "medium",
+    "evidence": "國際研究支持方向，臺灣需補租屋負擔與心理健康的本土追蹤資料。"
+  },
+  {
+    "fromTopic": "健康與照顧",
+    "fromVariable": "mental_health_need",
+    "polarity": "-",
+    "toTopic": "公共參與",
+    "toVariable": "public_agency",
+    "note": "心理負荷過高時，青年較難持續參與公共討論、整理資料或追蹤政策回應。",
+    "delay": "short",
+    "evidence": "待補本土參與者追蹤；目前先列為需驗證的跨議題假設。"
+  },
+  {
+    "fromTopic": "公共參與",
+    "fromVariable": "public_agency",
+    "polarity": "+",
+    "toTopic": "政策管考",
+    "toVariable": "response_transparency",
+    "note": "持續參與與追蹤會提高政府公開採納、未採納理由與修正時程的壓力。",
+    "delay": "medium",
+    "evidence": "參與制度推論，需以青諮採納率、回應時間與追蹤紀錄補強。"
+  },
+  {
+    "fromTopic": "政策管考",
+    "fromVariable": "budget_targeting",
+    "polarity": "-",
+    "toTopic": "居住與生活安全",
+    "toVariable": "housing_cost_burden",
+    "note": "預算若能對準租屋青年，租金補貼、社宅或租屋支持才有機會降低實際負擔。",
+    "delay": "short",
+    "evidence": "內政部租金補貼統計可追蹤補貼抵達與負擔下降。"
+  },
+  {
+    "fromTopic": "居住與生活安全",
+    "fromVariable": "housing_cost_burden",
+    "polarity": "+",
+    "toTopic": "勞動與職涯",
+    "toVariable": "commute_burden",
+    "note": "青年若只能在離工作或學習機會更遠的地方找到可負擔住所，通勤時間會成為隱性的生活成本。",
+    "delay": "medium",
+    "evidence": "可用 Twinkle Hub 的租賃實價登錄與交通運輸資料交叉；目前需補青年樣本。"
+  },
+  {
+    "fromTopic": "勞動與職涯",
+    "fromVariable": "commute_burden",
+    "polarity": "-",
+    "toTopic": "勞動與職涯",
+    "toVariable": "training_access",
+    "note": "通勤時間越長，越壓縮下班後訓練、求職準備與轉職探索時間。",
+    "delay": "short",
+    "evidence": "勞動部調查已指出未參訓原因含工作太忙，通勤因素需補問卷或交通資料。"
+  },
+  {
+    "fromTopic": "青年發展權",
+    "fromVariable": "family_support_buffer",
+    "polarity": "-",
+    "toTopic": "居住與生活安全",
+    "toVariable": "housing_cost_burden",
+    "note": "家庭住所與金錢支持能短期緩衝青年居住成本，但也會使家庭資源差異轉化為青年轉銜差異。",
+    "delay": "medium",
+    "evidence": "臺灣青年住房轉銜研究指出家庭支持與青年住房路徑高度交纏。"
+  },
+  {
+    "fromTopic": "政策管考",
+    "fromVariable": "implementation_accountability",
+    "polarity": "+",
+    "toTopic": "公共參與",
+    "toVariable": "public_agency",
+    "note": "政策承諾若能追到預算、採購、補助與執行結果，青年較容易看見參與後的實際影響。",
+    "delay": "medium",
+    "evidence": "臺灣參與式預算研究指出實質賦權取決於行政回應與制度設計。"
+  },
+  {
+    "fromTopic": "政策管考",
+    "fromVariable": "data_quality",
+    "polarity": "+",
+    "toTopic": "勞動與職涯",
+    "toVariable": "labor_market_fit",
+    "note": "就業調查、職缺、訓練與薪資資料若能串接，才看得出訓練是否真的連到較穩定的工作。",
+    "delay": "medium",
+    "evidence": "Twinkle Hub 可查得青年勞工調查與青年就業方案資料；需補長期成果追蹤。"
+  }
+]

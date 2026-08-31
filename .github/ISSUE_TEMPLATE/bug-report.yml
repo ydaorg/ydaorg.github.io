@@ -1,0 +1,36 @@
+name: 網站錯誤回報
+description: 回報網站顯示、建置、連結、PDF 或互動功能錯誤。
+title: "[錯誤] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 錯誤描述
+      placeholder: 發生了什麼？預期應該是什麼？
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: 發生頁面
+      placeholder: "例如：#/zh/viewpoints、#/zh/whitepaper、#/zh/disclosure"
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重現步驟
+      value: |
+        1.
+        2.
+        3.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截圖、錯誤訊息或補充資訊
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 初步確認
+      options:
+        - label: 我已確認這不是單一暫時性網路問題。
+        - label: 若是內容問題，我已附上對應檔案或頁面。

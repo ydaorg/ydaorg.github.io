@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dignified-life",
+    "title": "Youth rights and dignity are institutionally recognized",
+    "condition": "Young people are not only policy service users; they are rights holders. Policy should protect basic dignity in housing, work, health, learning and participation.",
+    "values": [
+      "Human-rights based",
+      "Leave no young person behind",
+      "Cross-agency responsibility",
+      "Generational justice"
+    ],
+    "strategy": "Connect the Youth Basic Act, youth policy whitepaper, youth impact assessment and theme data into one rights tracking framework.",
+    "evidence": "Youth2030 treats youth and human rights as a priority area and uses scorecards to track implementation. Taiwan’s Youth Basic Act creates a suitable institutional base for rights tracking.",
+    "topics": [
+      "Youth development rights",
+      "Housing and security",
+      "Labor and career",
+      "Health and care"
+    ],
+    "variables": [
+      "housing_cost_burden",
+      "income_security",
+      "career_mobility",
+      "mental_health_need"
+    ],
+    "sourceCards": [
+      "005-vision-dignified-youth-life",
+      "019-dataset-real-price-registration",
+      "020-dataset-youth-employment-support",
+      "021-dataset-mental-health-access"
+    ],
+    "trigger": "Updating this vision should trigger review of law, policy, data and causal edges across rights, housing, labor and health themes."
+  },
+  {
+    "id": "secure-housing",
+    "title": "A healthy and stable foundation for life",
+    "condition": "Young people can plan their futures with affordable housing, acceptable commuting, mental health support and basic life security.",
+    "values": [
+      "Health foundations",
+      "Housing stability",
+      "Information transparency",
+      "Accessible support"
+    ],
+    "strategy": "Read rental data, rent subsidies, social housing, transport and mental health service data together to identify livable youth life circles. This vision does not only ask whether a young person receives a subsidy; it asks whether post-subsidy rent, deposits, commuting time, housing quality and mental health support make life more stable.",
+    "evidence": "Youth2030 emphasizes informed and healthy foundations. Taiwan youth housing research also shows how family support, rental pathways and housing inequality are intertwined. The wall now uses rent-subsidy contract statistics, real-price registration fields, youth income and mental health access data as initial evidence, while still needing data on non-applicants, shared rentals, moving and commuting.",
+    "topics": [
+      "Housing and security",
+      "Health and care",
+      "Labor and career",
+      "Policy audit"
+    ],
+    "variables": [
+      "housing_cost_burden",
+      "rental_stability",
+      "commute_burden",
+      "family_support_buffer",
+      "counseling_access"
+    ],
+    "sourceCards": [
+      "002-housing-labor-crossover",
+      "010-policy-rental-data-transparency",
+      "019-dataset-real-price-registration"
+    ],
+    "trigger": "Updating this vision should review housing law, rent subsidy, social housing and rental price data."
+  },
+  {
+    "id": "good-work",
+    "title": "Decent work and economic security",
+    "condition": "Young people can maintain income security during job search, first employment and career transitions, with dignified, safe, fair and developmental work conditions.",
+    "values": [
+      "Decent work",
+      "Economic security",
+      "Right to learn",
+      "Transition protection"
+    ],
+    "strategy": "Move youth employment policy from short-term matching to transition protection, tracking work conditions, post-training income, stable employment and commute pressure. This vision connects income security, training access, training-to-work connection and benefit take-up to ask whether young people can leave draining work and choose a better next step.",
+    "evidence": "Youth2030 prioritizes decent work and economic empowerment. Taiwan youth labor survey data provides figures on wages, first-job search, job-change reasons and training barriers; employment incentives, job-search allowance and training data can then track whether support reduces transition risk.",
+    "topics": [
+      "Labor and career",
+      "Policy audit",
+      "Youth development rights"
+    ],
+    "variables": [
+      "income_security",
+      "training_access",
+      "labor_market_fit",
+      "benefit_take_up"
+    ],
+    "sourceCards": [
+      "009-indicator-youth-labor-transition",
+      "020-dataset-youth-employment-support"
+    ],
+    "trigger": "Updating this vision should review employment law, youth employment programs, labor surveys, training outcomes and long-term income data."
+  },
+  {
+    "id": "mental-health-access",
+    "title": "Resilience and security are built collectively",
+    "condition": "When young people face mental stress, unstable housing, care duties, disasters or public crises, they can access early support, community resources and sustainable safety nets.",
+    "values": [
+      "Resilience",
+      "Early support",
+      "Continuity of care",
+      "Community safety net"
+    ],
+    "strategy": "Move mental health from crisis response toward early support while tracking how housing, work, care and public crises compound youth risk. This vision reads need, help-seeking visibility, service capacity, waiting time and referral as one support chain, so policy cannot rely on usage counts alone.",
+    "evidence": "Youth2030 includes peace and resilience building as a priority. Taiwan’s support program has usage and partner-institution figures that show access is expanding, but the program age range is 15-45. The wall still needs the 18-35 user share, waiting time, failed booking reasons, referral outcomes and regional capacity.",
+    "topics": [
+      "Health and care",
+      "Housing and security",
+      "Labor and career",
+      "Policy audit"
+    ],
+    "variables": [
+      "mental_health_need",
+      "help_seeking_visibility",
+      "service_capacity",
+      "service_wait_time",
+      "counseling_access",
+      "housing_cost_burden"
+    ],
+    "sourceCards": [
+      "011-problem-mental-health-access",
+      "021-dataset-mental-health-access"
+    ],
+    "trigger": "Updating this vision should review mental health law, support programs, partner institutions, waiting time and high-risk referral data."
+  },
+  {
+    "id": "public-accountability",
+    "title": "Meaningful participation and public accountability",
+    "condition": "Youth input can be organized, answered, adopted or rejected with reasons, and traced to budgets, procurement, subsidies and implementation outcomes.",
+    "values": [
+      "Meaningful participation",
+      "Transparent response",
+      "Investing in youth solutions",
+      "Public accountability"
+    ],
+    "strategy": "Move participation from meetings and events to a policy response chain where each suggestion can be traced to decisions, budgets and implementation results.",
+    "evidence": "Youth2030 prioritizes participation and advocacy, and treats investment and accountability as foundational capabilities. Taiwan participation research also warns that formal participation needs administrative response and budget connection.",
+    "topics": [
+      "Participation",
+      "Policy audit",
+      "Youth development rights",
+      "Conference and vision"
+    ],
+    "variables": [
+      "public_agency",
+      "response_transparency",
+      "implementation_accountability",
+      "administrative_capacity",
+      "policy_trust"
+    ],
+    "sourceCards": [
+      "003-participatory-policy-design",
+      "007-policy-youth-advisory-group"
+    ],
+    "trigger": "Updating this vision should review youth councils, advisory mechanisms, adoption rates, response time and budget connection."
+  }
+]

@@ -1,0 +1,43 @@
+name: 資料來源或缺漏回報
+description: 回報缺少資料、來源待查、斷裂連結或需要補證據的內容。
+title: "[資料] "
+labels: ["source-needed", "needs-triage"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: 相關區域
+      options:
+        - 協會觀點
+        - 青年政策共創牆
+        - 公開徵信
+        - 年會資料
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 問題描述
+      placeholder: 哪個頁面、卡片或段落缺少資料？目前的問題是什麼？
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 相關頁面或檔案
+      placeholder: "#/zh/whitepaper 或 src/content/zh/whitepaper/..."
+  - type: textarea
+    id: suggested_sources
+    attributes:
+      label: 可能來源
+      description: 可貼政府資料、研究、新聞稿、會議紀錄、PDF 或其他公開來源。
+  - type: checkboxes
+    id: impact
+    attributes:
+      label: 影響範圍
+      options:
+        - label: 可能影響共創牆卡片分類或 related/backslink。
+        - label: 可能影響 variables 或 causal_links。
+        - label: 可能影響公開徵信展示。
+        - label: 只是錯字、連結或小幅修正。

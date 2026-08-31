@@ -1,0 +1,160 @@
+[
+  {
+    "id": "dignified-life",
+    "title": "青年權利與尊嚴被制度承認",
+    "condition": "青年不只是政策服務對象，而是權利主體。政策應保障青年在居住、工作、健康、學習與參與中的基本尊嚴，並避免把結構風險推回個人承擔。",
+    "values": [
+      "人權本位",
+      "不遺落任何青年",
+      "跨部會責任",
+      "世代正義"
+    ],
+    "strategy": "把青年基本法、青年政策白皮書、青年影響評估與主題資料接成同一套權利追蹤框架，檢查承諾是否轉成預算、服務、法規與可衡量成果。",
+    "evidence": "Youth2030 將「青年與人權」列為優先領域，並以紅黃綠 評分卡 追蹤承諾落實。臺灣青年基本法已建立白皮書、會報與青年影響評估制度，適合轉成可追蹤的權利框架。",
+    "topics": [
+      "青年發展權",
+      "居住與生活安全",
+      "勞動與職涯",
+      "健康與照顧"
+    ],
+    "variables": [
+      "housing_cost_burden",
+      "income_security",
+      "career_mobility",
+      "mental_health_need"
+    ],
+    "sourceCards": [
+      "005-vision-dignified-youth-life",
+      "022-vision-youth-policy-capability",
+      "029-research-youth2030-progress-framework"
+    ],
+    "trigger": "更新這張願景卡時，需重跑居住、勞動、健康與青年發展權主題的法規、政策、數據與因果邊檢查。"
+  },
+  {
+    "id": "secure-housing",
+    "title": "健康且穩定的生活基礎",
+    "condition": "青年能在可負擔居住、可接受通勤、心理支持與基本生活安全中安排未來，不讓家庭資源差異直接決定發展機會。",
+    "values": [
+      "健康基礎",
+      "居住安定",
+      "資訊透明",
+      "可近支持"
+    ],
+    "strategy": "把租賃資料、租金補貼、社會住宅、交通與心理健康服務資料共同判讀，找出青年可負擔且可支持的生活圈。這個願景不只問青年有沒有拿到補貼，而是問補貼後租金、押金、通勤時間、租屋品質與心理支持是否一起讓生活變得穩定。",
+    "evidence": "Youth2030 將「具備資訊與健康基礎」列為優先方向；臺灣青年住房研究也指出家庭支持、租屋路徑與住房不平等彼此交纏。共創牆目前以租金補貼有效租約、實價登錄欄位、青年收入與心理健康支持資料作為初始證據，但仍需補上未申請補貼者、合租、搬遷與通勤資料。",
+    "topics": [
+      "居住與生活安全",
+      "健康與照顧",
+      "勞動與職涯",
+      "政策管考"
+    ],
+    "variables": [
+      "housing_cost_burden",
+      "rental_stability",
+      "commute_burden",
+      "family_support_buffer",
+      "counseling_access"
+    ],
+    "sourceCards": [
+      "014-problem-youth-rental-burden",
+      "019-dataset-real-price-registration",
+      "023-research-taiwan-youth-housing-pathways"
+    ],
+    "trigger": "更新居住願景時，需檢查住宅法、租賃住宅市場發展及管理條例、租金補貼、社宅與租賃實價資料。"
+  },
+  {
+    "id": "good-work",
+    "title": "合宜工作與經濟安全",
+    "condition": "青年能在求職、初次就業與轉職期間維持收入安全，工作條件符合尊嚴、安全、公平與可發展性，訓練能連到實際職缺、薪資成長與職涯轉換，而不是在低薪與高成本中持續耗損。",
+    "values": [
+      "合宜工作",
+      "經濟安全",
+      "學習權",
+      "轉銜保障"
+    ],
+    "strategy": "把青年就業政策從短期媒合推進到轉銜保障，追蹤工作條件、訓練後收入、穩定就業、職涯轉換與租屋通勤壓力。這個願景把收入安全感、訓練可近性、訓練職場連結與支持使用率串在一起，判斷青年是否真的有能力拒絕耗損性工作並承擔下一步選擇。",
+    "evidence": "Youth2030 將 decent work 與經濟賦權列為優先方向；在臺灣脈絡中，共創牆採用「合宜工作」來強調工作條件是否具備尊嚴、安全、公平、合理報酬與成長可能。勞動部青年勞工調查已提供薪資、初次尋職、轉職原因與未參訓原因等數據；青年就業獎勵、尋職津貼與訓練資料則可用來追蹤支持是否降低轉銜風險。",
+    "topics": [
+      "勞動與職涯",
+      "政策管考",
+      "青年發展權"
+    ],
+    "variables": [
+      "income_security",
+      "training_access",
+      "labor_market_fit",
+      "benefit_take_up"
+    ],
+    "sourceCards": [
+      "013-indicator-youth-employment-security",
+      "020-dataset-youth-employment-support"
+    ],
+    "trigger": "更新工作願景時，需檢查就業服務法、青年就業方案、勞動調查、訓練成果與長期收入資料。"
+  },
+  {
+    "id": "mental-health-access",
+    "title": "韌性與安全感能被共同建立",
+    "condition": "青年遇到心理壓力、租屋不穩、照顧責任、災害或公共危機時，能取得早期支持、社區資源與可持續的安全網。",
+    "values": [
+      "韌性",
+      "早期支持",
+      "連續照顧",
+      "社區安全網"
+    ],
+    "strategy": "把心理健康從危機處理前移到早期支持，同時追蹤居住、就業、照顧與公共危機如何疊加成青年風險。這個願景把心理健康需求、求助可見度、服務量能、等待時間與轉介銜接視為同一條支持鏈，避免政策只用使用人次宣稱成效。",
+    "evidence": "Youth2030 將「和平與韌性建構」列為優先方向。衛福部青壯世代心理健康支持方案擴大心理諮商入口，已能用使用人次與合作機構數觀察入口擴張；但方案年齡範圍為 15 至 45 歲，仍需補上 18 至 35 歲使用者占比、等待時間、預約失敗原因、轉介結果與地區量能。",
+    "topics": [
+      "健康與照顧",
+      "居住與生活安全",
+      "勞動與職涯",
+      "政策管考"
+    ],
+    "variables": [
+      "mental_health_need",
+      "help_seeking_visibility",
+      "service_capacity",
+      "service_wait_time",
+      "counseling_access",
+      "housing_cost_burden"
+    ],
+    "sourceCards": [
+      "011-problem-mental-health-access",
+      "015-policy-mental-health-access",
+      "021-dataset-mental-health-access"
+    ],
+    "trigger": "更新心理健康願景時，需檢查精神衛生法、青壯世代心理健康支持方案、合作機構、等待時間與高風險轉介資料。"
+  },
+  {
+    "id": "public-accountability",
+    "title": "有意義參與與公共當責",
+    "condition": "青年意見能被整理、回應、採納或說明未採納理由，並能追到預算、採購、補助與執行結果。",
+    "values": [
+      "有意義參與",
+      "透明回應",
+      "投資青年解方",
+      "公共當責"
+    ],
+    "strategy": "把參與從會議與活動推進到政策回應鏈，要求每個建議能追到採納理由、預算、執行結果與青年組織資源。",
+    "evidence": "Youth2030 將「參與、倡議」列為優先方向，並把「投資與解方催化者」及「當責領導者」列為基礎能力。臺灣參與式政策研究也提醒，形式參與若沒有行政承接、預算與執行回應，難以形成實質賦權。",
+    "topics": [
+      "公共參與",
+      "政策管考",
+      "青年發展權",
+      "年會與願景"
+    ],
+    "variables": [
+      "public_agency",
+      "response_transparency",
+      "implementation_accountability",
+      "administrative_capacity",
+      "policy_trust"
+    ],
+    "sourceCards": [
+      "003-participatory-policy-design",
+      "007-policy-youth-advisory-group",
+      "024-research-participatory-accountability",
+      "029-research-youth2030-progress-framework"
+    ],
+    "trigger": "更新參與願景時，需檢查青年基本法會報、青諮機制、參與式政策研究、採納率、回應時間與預算銜接。"
+  }
+]

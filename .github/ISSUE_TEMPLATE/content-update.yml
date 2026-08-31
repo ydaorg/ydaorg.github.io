@@ -1,0 +1,73 @@
+name: 內容新增或更新
+description: 提出協會觀點、共創牆卡片、公開徵信檔案或頁面內容更新需求。
+title: "[內容] "
+labels: ["content", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        請用這個表單描述要新增或更新的內容。若已經準備好 Markdown、PDF 或資料來源，建議直接開 PR。
+  - type: dropdown
+    id: content_type
+    attributes:
+      label: 內容類型
+      options:
+        - 協會觀點文章
+        - 青年政策共創牆卡片
+        - 公開徵信 PDF / 連結
+        - 年會資料
+        - 一般頁面文字
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 更新摘要
+      description: 請說明要新增或修改什麼，以及為什麼需要更新。
+      placeholder: 例如：新增 2025 年度現金收支表，並設為公開徵信最新年度。
+    validations:
+      required: true
+  - type: textarea
+    id: target_paths
+    attributes:
+      label: 建議更新位置
+      description: 若知道檔案位置，請列出；不知道可留空。
+      value: |
+        - src/content/zh/blog/
+        - src/content/zh/whitepaper/
+        - src/content/zh/visions.json
+        - src/content/zh/causal-variables.json
+        - src/content/zh/causal-links.json
+        - src/content/zh/causal-loops.json
+        - src/content/zh/disclosure.json
+        - public/disclosure/
+  - type: textarea
+    id: source
+    attributes:
+      label: 來源或附件
+      description: 請貼上來源網址、PDF 連結、原始文字、資料集或待轉換內容。
+    validations:
+      required: false
+  - type: textarea
+    id: metadata
+    attributes:
+      label: 建議 metadata
+      description: 共創牆卡片請盡量提供 topics、variables、related、causal_links。
+      value: |
+        topics:
+        variables:
+        related:
+        responds_to:
+        causal_links:
+    validations:
+      required: false
+  - type: checkboxes
+    id: review_checks
+    attributes:
+      label: 審閱提醒
+      options:
+        - label: 來源可公開引用或上架。
+        - label: 若涉及因果關係，已標示證據、延遲與不確定性。
+        - label: 若涉及公開徵信，檔案名稱、年度與狀態清楚。
+        - label: 我了解正式發布仍需維護者審閱或 PR 合併。
